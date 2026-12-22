@@ -1,0 +1,621 @@
+{
+ "release": "osu-cc-1",
+ "canciones": [
+  {
+   "id": 2698597,
+   "titulo": "Le Grand Chase",
+   "artista": "Kevin MacLeod",
+   "mapper": "TAG CLAN",
+   "dificultad": "Chased",
+   "set_osu": 1301040,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1800021",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/2698597.bpm",
+    "md5": "63471e738256b112fe8cd0ef9a3baca2",
+    "bytes": 110144
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/2698597.bpmd",
+    "md5": "d29c1c324b551b0b129e67ec1f17cb50",
+    "bytes": 2425776
+   }
+  },
+  {
+   "id": 3327184,
+   "titulo": "Monkeys Spinning Monkeys",
+   "artista": "Kevin MacLeod",
+   "mapper": "N0t_Hyp3r",
+   "dificultad": "Lmao",
+   "set_osu": 1629887,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1400011",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/3327184.bpm",
+    "md5": "069a661ea382a0418496fee37fa8aae7",
+    "bytes": 98544
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/3327184.bpmd",
+    "md5": "fe7c31e325c7b54cc762bb063c822fd7",
+    "bytes": 807808
+   }
+  },
+  {
+   "id": 4237285,
+   "titulo": "Electrodoodle",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Electrodoodle",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1200079",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237285.bpm",
+    "md5": "44ca70d1f704e940a33d5281ce1b15a4",
+    "bytes": 169824
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237285.bpmd",
+    "md5": "bf7e5be723fc62070c43dd4fdd878e84",
+    "bytes": 6644640
+   }
+  },
+  {
+   "id": 4237286,
+   "titulo": "Fluffing a Duck",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Fluffing a Duck",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100768",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237286.bpm",
+    "md5": "cb0a3d60dd8ecf75ac54b6bbe3d4a850",
+    "bytes": 45584
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237286.bpmd",
+    "md5": "6f455eee4c48f8bf95c86f994a5b131b",
+    "bytes": 3304224
+   }
+  },
+  {
+   "id": 4237287,
+   "titulo": "Investigations",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Investigations",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100646",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237287.bpm",
+    "md5": "a575fa717a4d17d9eafdc8da5298c217",
+    "bytes": 39424
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237287.bpmd",
+    "md5": "04245e19c64c611769e3f959f1b45613",
+    "bytes": 3762032
+   }
+  },
+  {
+   "id": 4237288,
+   "titulo": "Jaunty Gumption",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Jaunty Gumption",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1300017",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237288.bpm",
+    "md5": "dfbb2cd27f65aa3aecde836bff4fde0e",
+    "bytes": 147648
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237288.bpmd",
+    "md5": "bd948fbfd720e36b4ee5203fe3d3ce11",
+    "bytes": 4738800
+   }
+  },
+  {
+   "id": 4237289,
+   "titulo": "Local Forecast - Elevator",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Local Forecast - Elevator",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1300012",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237289.bpm",
+    "md5": "b1e1bce22c9453fd64915e36c80ffd7c",
+    "bytes": 186496
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237289.bpmd",
+    "md5": "a2cce03d82e2f7e05c354db4b2392328",
+    "bytes": 4546352
+   }
+  },
+  {
+   "id": 4237290,
+   "titulo": "Monkeys Spinning Monkeys",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Monkeys Spinning Monkeys",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1400011",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237290.bpm",
+    "md5": "1a5d6e1b570c869b6a0601264b00998b",
+    "bytes": 112864
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237290.bpmd",
+    "md5": "7e6c5b1b55956773751337d52f22d24b",
+    "bytes": 5005216
+   }
+  },
+  {
+   "id": 4237291,
+   "titulo": "Move Forward",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Move Forward",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1300018",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237291.bpm",
+    "md5": "c8ff1b654d2a8baa4192fc18b333c20d",
+    "bytes": 72192
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237291.bpmd",
+    "md5": "ec9085a689ee790ff3bc8bef8c34186a",
+    "bytes": 2772304
+   }
+  },
+  {
+   "id": 4237292,
+   "titulo": "Movement Proposition",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Movement Proposition",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100778",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237292.bpm",
+    "md5": "a6c51220fb4faf67954be06b7a11091c",
+    "bytes": 203616
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237292.bpmd",
+    "md5": "6e191e226308575e9ffe56909c79d5a7",
+    "bytes": 5642592
+   }
+  },
+  {
+   "id": 4237293,
+   "titulo": "Pixel Peeker Polka - faster",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Pixel Peeker Polka - faster",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100833",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237293.bpm",
+    "md5": "6dee24b61144ea8279787d793b945ae3",
+    "bytes": 253168
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237293.bpmd",
+    "md5": "c46a5d08423a24940e56dc396879386a",
+    "bytes": 8082432
+   }
+  },
+  {
+   "id": 4237294,
+   "titulo": "Scheming Weasel (faster version)",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Scheming Weasel (faster version)",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100085",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237294.bpm",
+    "md5": "e271758d1ef374145e9c9500a338c718",
+    "bytes": 61104
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237294.bpmd",
+    "md5": "a3167b7ab45d681ccc335af13c0e6642",
+    "bytes": 3664416
+   }
+  },
+  {
+   "id": 4237295,
+   "titulo": "Sneaky Adventure",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Sneaky Adventure",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100644",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237295.bpm",
+    "md5": "4b6a7d5b03ed336679d98da1f29624ff",
+    "bytes": 27456
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237295.bpmd",
+    "md5": "3096173b5a4c96802acd1b81279413fb",
+    "bytes": 2940272
+   }
+  },
+  {
+   "id": 4237296,
+   "titulo": "Sneaky Snitch",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Sneaky Snitch",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100772",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237296.bpm",
+    "md5": "478d191d18f630dc2a69b0607dee47da",
+    "bytes": 79792
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237296.bpmd",
+    "md5": "39218dd1d25a007d058d30b68135d086",
+    "bytes": 5466944
+   }
+  },
+  {
+   "id": 4237297,
+   "titulo": "Who Likes to Party",
+   "artista": "Kevin MacLeod",
+   "mapper": "mystV",
+   "dificultad": "Who Likes to Party",
+   "set_osu": 2032739,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1200075",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237297.bpm",
+    "md5": "95ae40e77e33f7362b95381dc591c1cb",
+    "bytes": 354128
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4237297.bpmd",
+    "md5": "793f40456f530aa03812ea435091400a",
+    "bytes": 10301776
+   }
+  },
+  {
+   "id": 4756953,
+   "titulo": "Spazzmatica Polka",
+   "artista": "Kevin MacLeod",
+   "mapper": "Veridore",
+   "dificultad": "Circus",
+   "set_osu": 2238628,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100721",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4756953.bpm",
+    "md5": "cf085baff36a706842cde5d63f28409b",
+    "bytes": 224208
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4756953.bpmd",
+    "md5": "c14ee83dc923d1a7ab53aa824f9b9c60",
+    "bytes": 2306928
+   }
+  },
+  {
+   "id": 4975076,
+   "titulo": "Sneaky Snitch",
+   "artista": "Kevin MacLeod",
+   "mapper": "deerpusher",
+   "dificultad": "osu mania trolling compilation",
+   "set_osu": 2322033,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100772",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4975076.bpm",
+    "md5": "376ba022145ba59e5c7958b8e2acd628",
+    "bytes": 155296
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/4975076.bpmd",
+    "md5": "90f0ce0439d43d4b6de21426c76cd55f",
+    "bytes": 2185520
+   }
+  },
+  {
+   "id": 5105617,
+   "titulo": "Spazzmatica Polka",
+   "artista": "Kevin MacLeod",
+   "mapper": "iAMdisable",
+   "dificultad": "Hi",
+   "set_osu": 2366989,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100721",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5105617.bpm",
+    "md5": "8a66c0c84e8c3071634ff2529ba710b0",
+    "bytes": 216640
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5105617.bpmd",
+    "md5": "6a3eb190651677651ed6a8a34047fe33",
+    "bytes": 1537952
+   }
+  },
+  {
+   "id": 5307074,
+   "titulo": "Local Forecast - Elevator",
+   "artista": "Kevin MacLeod",
+   "mapper": "Dieroblox2000",
+   "dificultad": "Hard",
+   "set_osu": 2434857,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1300012",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5307074.bpm",
+    "md5": "ef79405ad237cb87da023f7985a8a499",
+    "bytes": 72672
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5307074.bpmd",
+    "md5": "6a56944d1c5ff9b88e82e068f6bfee25",
+    "bytes": 3050864
+   }
+  },
+  {
+   "id": 5401942,
+   "titulo": "Exit the Premises",
+   "artista": "Kevin MacLeod",
+   "mapper": "ElReyPachecoC",
+   "dificultad": "Expert",
+   "set_osu": 2467183,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1500029",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5401942.bpm",
+    "md5": "83f5705c763b1661f3a740096762e5cb",
+    "bytes": 430208
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5401942.bpmd",
+    "md5": "1e0b5c13ba319d2d40cadbd5fe768d70",
+    "bytes": 8495168
+   }
+  },
+  {
+   "id": 5607700,
+   "titulo": "Exit the Premises",
+   "artista": "Kevin MacLeod",
+   "mapper": "ElReyPachecoC",
+   "dificultad": "Insane",
+   "set_osu": 2467183,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1500029",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5607700.bpm",
+    "md5": "b723d08f8ecdaac01f52d6c172a6da72",
+    "bytes": 269648
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5607700.bpmd",
+    "md5": "0007e774789e23a1b88f8fb7e25fcd06",
+    "bytes": 8495168
+   }
+  },
+  {
+   "id": 5571691,
+   "titulo": "Bittersweet",
+   "artista": "Kevin MacLeod",
+   "mapper": "Kiwimaa",
+   "dificultad": "Normal",
+   "set_osu": 2523137,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1700004",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571691.bpm",
+    "md5": "e3e3565860f4bf04fd5d69c2c0b3a970",
+    "bytes": 29968
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571691.bpmd",
+    "md5": "fe933b472f70978de0108a71aa92fc71",
+    "bytes": 1630880
+   }
+  },
+  {
+   "id": 5571690,
+   "titulo": "Bittersweet",
+   "artista": "Kevin MacLeod",
+   "mapper": "Kiwimaa",
+   "dificultad": "Hard",
+   "set_osu": 2523137,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1700004",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571690.bpm",
+    "md5": "512803c4a1da6b3f41459194b117b5e9",
+    "bytes": 38448
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571690.bpmd",
+    "md5": "42d012fcaf59fb23d0f4033d1d76ccc1",
+    "bytes": 1630880
+   }
+  },
+  {
+   "id": 5571692,
+   "titulo": "Bittersweet",
+   "artista": "Kevin MacLeod",
+   "mapper": "Kiwimaa",
+   "dificultad": "Easy",
+   "set_osu": 2523137,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1700004",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571692.bpm",
+    "md5": "1079af622a4484245f3fd76b843fa529",
+    "bytes": 16592
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5571692.bpmd",
+    "md5": "56236f1036a691c7e6f4f0b04e88c63b",
+    "bytes": 1630880
+   }
+  },
+  {
+   "id": 5662389,
+   "titulo": "Shiny Tech",
+   "artista": "Kevin MacLeod",
+   "mapper": "[Crz]RafaelPC",
+   "dificultad": "Speedrun",
+   "set_osu": 2552112,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1100078",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5662389.bpm",
+    "md5": "bac5bacf82764a3f11a699e163997d96",
+    "bytes": 397792
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5662389.bpmd",
+    "md5": "d8e4743796d257a10e5940ba11b2b163",
+    "bytes": 5369200
+   }
+  },
+  {
+   "id": 5860429,
+   "titulo": "Local Forecast - Elevator",
+   "artista": "Kevin MacLeod",
+   "mapper": "20Naya",
+   "dificultad": "rising boringly slow",
+   "set_osu": 2614546,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1300012",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5860429.bpm",
+    "md5": "4d91f255e9a7995a11d95ac7805e7621",
+    "bytes": 262560
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5860429.bpmd",
+    "md5": "b17ec16f1a4dfc768c7ebb269f62dd51",
+    "bytes": 3029376
+   }
+  },
+  {
+   "id": 5867012,
+   "titulo": "RetroFuture Clean",
+   "artista": "Kevin MacLeod",
+   "mapper": "testenseiisreal",
+   "dificultad": "Hard",
+   "set_osu": 2616197,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1200040",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5867012.bpm",
+    "md5": "5f26d19f7e158b492f64ceee84031f4a",
+    "bytes": 343776
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/5867012.bpmd",
+    "md5": "c521273234bf017d1f8188868d881466",
+    "bytes": 8252432
+   }
+  },
+  {
+   "id": 6070058,
+   "titulo": "New Friendly",
+   "artista": "Kevin MacLeod",
+   "mapper": "no_one_9847",
+   "dificultad": "Yeah I know, she was so surprised!",
+   "set_osu": 2673846,
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "incompetech.com",
+   "isrc": "USUAN1200112",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/6070058.bpm",
+    "md5": "29757343b9830987c3e8610cae54537e",
+    "bytes": 170864
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-cc-1/6070058.bpmd",
+    "md5": "2ebee5885803c0c76a9c9a56b526016b",
+    "bytes": 6864464
+   }
+  }
+ ]
+}

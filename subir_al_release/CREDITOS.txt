@@ -1,0 +1,25 @@
+"Bittersweet" Kevin MacLeod (incompetech.com)
+"Electrodoodle" Kevin MacLeod (incompetech.com)
+"Exit the Premises" Kevin MacLeod (incompetech.com)
+"Fluffing a Duck" Kevin MacLeod (incompetech.com)
+"Investigations" Kevin MacLeod (incompetech.com)
+"Jaunty Gumption" Kevin MacLeod (incompetech.com)
+"Le Grand Chase" Kevin MacLeod (incompetech.com)
+"Local Forecast - Elevator" Kevin MacLeod (incompetech.com)
+"Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com)
+"Move Forward" Kevin MacLeod (incompetech.com)
+"Movement Proposition" Kevin MacLeod (incompetech.com)
+"New Friendly" Kevin MacLeod (incompetech.com)
+"Pixel Peeker Polka - faster" Kevin MacLeod (incompetech.com)
+"RetroFuture Clean" Kevin MacLeod (incompetech.com)
+"Scheming Weasel (faster version)" Kevin MacLeod (incompetech.com)
+"Shiny Tech" Kevin MacLeod (incompetech.com)
+"Sneaky Adventure" Kevin MacLeod (incompetech.com)
+"Sneaky Snitch" Kevin MacLeod (incompetech.com)
+"Spazzmatica Polka" Kevin MacLeod (incompetech.com)
+"Who Likes to Party" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+Cambios: solo el formato (archivo cifrado para el juego); algunos mapas traen la cancion recortada o reexportada por su mapper.
+Los charts son de cada mapper de osu! (ver MAPA.md); si alguno pide quitar el suyo, se quita.
