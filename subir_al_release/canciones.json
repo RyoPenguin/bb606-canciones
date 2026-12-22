@@ -1,0 +1,1435 @@
+{
+ "release": "osu-camellia-1",
+ "canciones": [
+  {
+   "id": 1950801,
+   "titulo": "GHOST",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "WISP [NM]",
+   "set_osu": 639647,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950801.bpm",
+    "md5": "defd149a5ee522dd42e70b731d5417a5",
+    "bytes": 159888
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950801.bpmd",
+    "md5": "15fea8fbb99a51e9f086c6c83f1ba40e",
+    "bytes": 8449936
+   }
+  },
+  {
+   "id": 1950800,
+   "titulo": "GHOST",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "SPIRIT (2017)",
+   "set_osu": 639647,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950800.bpm",
+    "md5": "81eb4807ce29a335b9e0b9b3b9880310",
+    "bytes": 447552
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950800.bpmd",
+    "md5": "6e1154e56861a8ff26de5475e1a2a7f1",
+    "bytes": 8449936
+   }
+  },
+  {
+   "id": 1950799,
+   "titulo": "GHOST",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "SPECTRE (2017)",
+   "set_osu": 639647,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950799.bpm",
+    "md5": "b057d2d1493552dbea8eb08026012e46",
+    "bytes": 569008
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1950799.bpmd",
+    "md5": "c7aef760d35c0ae0037068a97e8fbe4c",
+    "bytes": 8449936
+   }
+  },
+  {
+   "id": 1241954,
+   "titulo": "Exit This Earth's Atomosphere",
+   "artista": "Camellia",
+   "mapper": "Protastic101",
+   "dificultad": "9.8 m/s",
+   "set_osu": 575053,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1241954.bpm",
+    "md5": "64b003fd02615f9504ad645f610de8c1",
+    "bytes": 129152
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1241954.bpmd",
+    "md5": "ac1827e878271404102bc4457008dcbd",
+    "bytes": 7972192
+   }
+  },
+  {
+   "id": 1218547,
+   "titulo": "Exit This Earth's Atomosphere",
+   "artista": "Camellia",
+   "mapper": "Protastic101",
+   "dificultad": "1.023 km/s",
+   "set_osu": 575053,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1218547.bpm",
+    "md5": "62075c0529131cc96584c82f1c5d85ee",
+    "bytes": 349952
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1218547.bpmd",
+    "md5": "e3cbb3687bf81fc7adb80d8d0e3b17e7",
+    "bytes": 7972192
+   }
+  },
+  {
+   "id": 1217803,
+   "titulo": "Exit This Earth's Atomosphere",
+   "artista": "Camellia",
+   "mapper": "Protastic101",
+   "dificultad": "11.186 km/s",
+   "set_osu": 575053,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1217803.bpm",
+    "md5": "98b13516f0af819ad39e460fe9fed70e",
+    "bytes": 456336
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1217803.bpmd",
+    "md5": "e3440de38d44060695fcee69af0c3274",
+    "bytes": 7972192
+   }
+  },
+  {
+   "id": 975667,
+   "titulo": "Light It Up",
+   "artista": "Camellia",
+   "mapper": "Hiranaka",
+   "dificultad": "Lightning",
+   "set_osu": 455164,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/975667.bpm",
+    "md5": "8e73f9f2554e63119bb92d7d3705402b",
+    "bytes": 464016
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/975667.bpmd",
+    "md5": "0a70a54ff9cafd0b2e0419d9ed2f8223",
+    "bytes": 8985136
+   }
+  },
+  {
+   "id": 2361579,
+   "titulo": "We Could Get More Machinegun Psystyle! (And More Genre Switches)",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "Easy",
+   "set_osu": 1130564,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361579.bpm",
+    "md5": "406b52b7524058ddfde4cbf27b6d1bd2",
+    "bytes": 142720
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361579.bpmd",
+    "md5": "529924b865bc23b2345de19de4a46c12",
+    "bytes": 7807392
+   }
+  },
+  {
+   "id": 2361580,
+   "titulo": "We Could Get More Machinegun Psystyle! (And More Genre Switches)",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "Hard",
+   "set_osu": 1130564,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361580.bpm",
+    "md5": "0ccfa308ec7625e5d8ea6ea5ad02d420",
+    "bytes": 372400
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361580.bpmd",
+    "md5": "9327b9913e1fa274413b634b719d86a5",
+    "bytes": 7807392
+   }
+  },
+  {
+   "id": 2361582,
+   "titulo": "We Could Get More Machinegun Psystyle! (And More Genre Switches)",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "Machinegun Psystyle!",
+   "set_osu": 1130564,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361582.bpm",
+    "md5": "eaf1e13e761fed49aab0127426635ee7",
+    "bytes": 554064
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2361582.bpmd",
+    "md5": "f42eed423a0b00a6577053424034ff30",
+    "bytes": 7807392
+   }
+  },
+  {
+   "id": 823842,
+   "titulo": "PLANET//SHAPER",
+   "artista": "Camellia",
+   "mapper": "Evening",
+   "dificultad": "GEOLOGICAL//IRRESOLUTION",
+   "set_osu": 376293,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/823842.bpm",
+    "md5": "0485e41b5be413d304f304391b5dc3d8",
+    "bytes": 701536
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/823842.bpmd",
+    "md5": "c6b97221419e00f70e418aa9f8236e41",
+    "bytes": 10034336
+   }
+  },
+  {
+   "id": 3672145,
+   "titulo": "GHOUL",
+   "artista": "Camellia",
+   "mapper": "Yokkako",
+   "dificultad": "Spiritual Disaster",
+   "set_osu": 1516907,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3672145.bpm",
+    "md5": "d11d6edbb6f38433068b418393949788",
+    "bytes": 488368
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3672145.bpmd",
+    "md5": "99092d7986e0d8e703e04bd22f030908",
+    "bytes": 6591952
+   }
+  },
+  {
+   "id": 1704081,
+   "titulo": "Quaoar",
+   "artista": "Camellia",
+   "mapper": "-MysticEyes",
+   "dificultad": "Astral (Hard)",
+   "set_osu": 812418,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704081.bpm",
+    "md5": "22ea051c77b06591e26cc2b142d4dafb",
+    "bytes": 271632
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704081.bpmd",
+    "md5": "6df06d763c1d94dd666a9bef738f62b5",
+    "bytes": 6818768
+   }
+  },
+  {
+   "id": 1704084,
+   "titulo": "Quaoar",
+   "artista": "Camellia",
+   "mapper": "-MysticEyes",
+   "dificultad": "Ethereal (Insane)",
+   "set_osu": 812418,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704084.bpm",
+    "md5": "2f99c6d07775331fa483b2054cfea202",
+    "bytes": 325664
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704084.bpmd",
+    "md5": "ffcc904b64f57c086f1b8accb60795fa",
+    "bytes": 6818768
+   }
+  },
+  {
+   "id": 1704082,
+   "titulo": "Quaoar",
+   "artista": "Camellia",
+   "mapper": "-MysticEyes",
+   "dificultad": "Celestial",
+   "set_osu": 812418,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704082.bpm",
+    "md5": "817c58192682e1b7d53ffae9cdc2fee0",
+    "bytes": 343504
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1704082.bpmd",
+    "md5": "82a22382f2eee392f9e79ef5e3b50e6c",
+    "bytes": 6818768
+   }
+  },
+  {
+   "id": 3931239,
+   "titulo": "Blackmagik Blazing",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "Normal",
+   "set_osu": 1755294,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3931239.bpm",
+    "md5": "5f7d5cc5361842d12c03ccbdfe6bbd8b",
+    "bytes": 192432
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3931239.bpmd",
+    "md5": "37c5f31e4c960750d2a27fa50363d59c",
+    "bytes": 6529696
+   }
+  },
+  {
+   "id": 3739219,
+   "titulo": "Blackmagik Blazing",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "Another",
+   "set_osu": 1755294,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3739219.bpm",
+    "md5": "46986487ac3886eece3ed10c7f0592c8",
+    "bytes": 433536
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3739219.bpmd",
+    "md5": "09e428905b875e3a709c7be1602228ca",
+    "bytes": 6529696
+   }
+  },
+  {
+   "id": 3592063,
+   "titulo": "Blackmagik Blazing",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "The Sorcerer's Apprentice",
+   "set_osu": 1755294,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3592063.bpm",
+    "md5": "e800e36f3b19153dbf547551a51a9944",
+    "bytes": 538016
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3592063.bpmd",
+    "md5": "e67c77f2971d8adb76a5062b3f850004",
+    "bytes": 6529696
+   }
+  },
+  {
+   "id": 2082654,
+   "titulo": "Clouds in the Blue",
+   "artista": "Camellia",
+   "mapper": "Asherz007",
+   "dificultad": "Normal",
+   "set_osu": 995539,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082654.bpm",
+    "md5": "f12c64c60036c924b82c2ddd38056a96",
+    "bytes": 142352
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082654.bpmd",
+    "md5": "df370f95601d1d66649188951ca9948a",
+    "bytes": 6913312
+   }
+  },
+  {
+   "id": 2082653,
+   "titulo": "Clouds in the Blue",
+   "artista": "Camellia",
+   "mapper": "Asherz007",
+   "dificultad": "Insane",
+   "set_osu": 995539,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082653.bpm",
+    "md5": "e625655a7602b2fe63b0938b96dd617d",
+    "bytes": 316112
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082653.bpmd",
+    "md5": "c3ba937155af9e6123da6914d8b1767e",
+    "bytes": 6913312
+   }
+  },
+  {
+   "id": 2082541,
+   "titulo": "Clouds in the Blue",
+   "artista": "Camellia",
+   "mapper": "Asherz007",
+   "dificultad": "Skyward",
+   "set_osu": 995539,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082541.bpm",
+    "md5": "c85b081ddfd9fdc47350dbad9517dcd5",
+    "bytes": 469872
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2082541.bpmd",
+    "md5": "ce61faefcb9ebb4dcb0df96e42358d4c",
+    "bytes": 6913312
+   }
+  },
+  {
+   "id": 2363101,
+   "titulo": "WHAT THE CAT!?",
+   "artista": "Camellia",
+   "mapper": "Dubstek",
+   "dificultad": "Normal :3",
+   "set_osu": 1063740,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2363101.bpm",
+    "md5": "5210b397e233a3829a01654c595d072d",
+    "bytes": 172416
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2363101.bpmd",
+    "md5": "4b7178a23e4dec9fdfc84b391cf8aa8a",
+    "bytes": 5281392
+   }
+  },
+  {
+   "id": 2322442,
+   "titulo": "WHAT THE CAT!?",
+   "artista": "Camellia",
+   "mapper": "Dubstek",
+   "dificultad": "Hard :3",
+   "set_osu": 1063740,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2322442.bpm",
+    "md5": "ccea1037c18699feed43f2d6526a0a11",
+    "bytes": 269424
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2322442.bpmd",
+    "md5": "cabdaf89fb6a31766847d4d3e04e440d",
+    "bytes": 5281392
+   }
+  },
+  {
+   "id": 2227269,
+   "titulo": "WHAT THE CAT!?",
+   "artista": "Camellia",
+   "mapper": "Dubstek",
+   "dificultad": "='w'=",
+   "set_osu": 1063740,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2227269.bpm",
+    "md5": "a57c888c1047d53ce67ff022b06b5421",
+    "bytes": 391600
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2227269.bpmd",
+    "md5": "2f9f992b7363f7da3a73e69d194eea3e",
+    "bytes": 5281392
+   }
+  },
+  {
+   "id": 3536470,
+   "titulo": "Fastest Crash",
+   "artista": "Camellia",
+   "mapper": "_Hikari",
+   "dificultad": "Easy",
+   "set_osu": 1725902,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3536470.bpm",
+    "md5": "9d08a6d7a92a16d60ec743b33f960be7",
+    "bytes": 110112
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3536470.bpmd",
+    "md5": "d92258f69b2f350280c0565a5573f0e5",
+    "bytes": 6090768
+   }
+  },
+  {
+   "id": 3528557,
+   "titulo": "Fastest Crash",
+   "artista": "Camellia",
+   "mapper": "_Hikari",
+   "dificultad": "Seiran's Insane",
+   "set_osu": 1725902,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3528557.bpm",
+    "md5": "5ded57b4b89acea19b377f86cf0a213a",
+    "bytes": 322048
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3528557.bpmd",
+    "md5": "fa9dd2bc2e0ff512a780eeb9072dcb0f",
+    "bytes": 6090768
+   }
+  },
+  {
+   "id": 3527169,
+   "titulo": "Fastest Crash",
+   "artista": "Camellia",
+   "mapper": "_Hikari",
+   "dificultad": "Ludicrous Speed",
+   "set_osu": 1725902,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3527169.bpm",
+    "md5": "28212d9deaaef433b3991e595ff83545",
+    "bytes": 461296
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3527169.bpmd",
+    "md5": "94589aa19251680e4a4a75bb31aca6be",
+    "bytes": 6090768
+   }
+  },
+  {
+   "id": 2159349,
+   "titulo": "KillerBeast",
+   "artista": "Camellia",
+   "mapper": "IceDynamix",
+   "dificultad": "prey (nsv)",
+   "set_osu": 1032781,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2159349.bpm",
+    "md5": "b8b45b41dec9006c148c041bc68c99f4",
+    "bytes": 306992
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2159349.bpmd",
+    "md5": "0e3c37af8aee17f5e1fbe1eeefd2fbcd",
+    "bytes": 5978512
+   }
+  },
+  {
+   "id": 2160748,
+   "titulo": "KillerBeast",
+   "artista": "Camellia",
+   "mapper": "IceDynamix",
+   "dificultad": "hunter (sv)",
+   "set_osu": 1032781,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2160748.bpm",
+    "md5": "60e2e59cc3d80f7dd641f1fdcbd5294c",
+    "bytes": 396560
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2160748.bpmd",
+    "md5": "d10a1d818de55cdabba4b6a5beff8e1e",
+    "bytes": 5978512
+   }
+  },
+  {
+   "id": 3083481,
+   "titulo": "OOPARTS",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "Antikythera",
+   "set_osu": 1505323,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3083481.bpm",
+    "md5": "665a0e7d1a398826b319b0cfc2fef653",
+    "bytes": 802640
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3083481.bpmd",
+    "md5": "22907bc21395d7eb4028c0cd6e645ea8",
+    "bytes": 9881936
+   }
+  },
+  {
+   "id": 3987696,
+   "titulo": "t/a/n/a/s/i/n/n",
+   "artista": "Camellia",
+   "mapper": "JahsehOnMyWrist",
+   "dificultad": "h/a/r/d",
+   "set_osu": 1930417,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987696.bpm",
+    "md5": "a78f20e3fce0f992c82f4d7c4eeec9eb",
+    "bytes": 190896
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987696.bpmd",
+    "md5": "cf004cc0067444ff9c8ebb9e6c4b6eed",
+    "bytes": 4899568
+   }
+  },
+  {
+   "id": 3987695,
+   "titulo": "t/a/n/a/s/i/n/n",
+   "artista": "Camellia",
+   "mapper": "JahsehOnMyWrist",
+   "dificultad": "i/n/s/a/n/e",
+   "set_osu": 1930417,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987695.bpm",
+    "md5": "b2503e45ca55795738a53d7243744c87",
+    "bytes": 333104
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987695.bpmd",
+    "md5": "afcad50a7363c0ec35ed679829c0401c",
+    "bytes": 4899568
+   }
+  },
+  {
+   "id": 3987693,
+   "titulo": "t/a/n/a/s/i/n/n",
+   "artista": "Camellia",
+   "mapper": "JahsehOnMyWrist",
+   "dificultad": "e/x/p/e/r/t",
+   "set_osu": 1930417,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987693.bpm",
+    "md5": "2e04ff126c0921ed73efcea5bd9f6d7d",
+    "bytes": 396128
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3987693.bpmd",
+    "md5": "617064cf1616a4eeea2a2d9aab8dcf93",
+    "bytes": 4899568
+   }
+  },
+  {
+   "id": 2639585,
+   "titulo": "Alone intelligence",
+   "artista": "Camellia",
+   "mapper": "guden",
+   "dificultad": "Easy",
+   "set_osu": 1235533,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2639585.bpm",
+    "md5": "e09b9c5c746a7f7c75d38bf5a4152c1f",
+    "bytes": 52368
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2639585.bpmd",
+    "md5": "efde9e5fda91f30753406fb3676515c2",
+    "bytes": 5186784
+   }
+  },
+  {
+   "id": 2639586,
+   "titulo": "Alone intelligence",
+   "artista": "Camellia",
+   "mapper": "guden",
+   "dificultad": "Hard",
+   "set_osu": 1235533,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2639586.bpm",
+    "md5": "241ed90bc4958451f1b9831821e935f5",
+    "bytes": 154640
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2639586.bpmd",
+    "md5": "5101dcefa74d95ce417561bb7a157159",
+    "bytes": 5186784
+   }
+  },
+  {
+   "id": 2568385,
+   "titulo": "Alone intelligence",
+   "artista": "Camellia",
+   "mapper": "guden",
+   "dificultad": "Solace",
+   "set_osu": 1235533,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2568385.bpm",
+    "md5": "9f7a63b932287accdadf017b1c8efb63",
+    "bytes": 243648
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2568385.bpmd",
+    "md5": "980aca2f48d729d2fd5c74c53d1dc23d",
+    "bytes": 5186784
+   }
+  },
+  {
+   "id": 3225659,
+   "titulo": "CICADA3302",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "Easy",
+   "set_osu": 1579707,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3225659.bpm",
+    "md5": "b120ac8ee3af632605348a55c35b52d5",
+    "bytes": 192640
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3225659.bpmd",
+    "md5": "737523958f4603c5bd86fd312f6597ec",
+    "bytes": 10561280
+   }
+  },
+  {
+   "id": 3225661,
+   "titulo": "CICADA3302",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "Insane",
+   "set_osu": 1579707,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3225661.bpm",
+    "md5": "cf966d40eabea59a9d4bb0b398d03d2e",
+    "bytes": 532064
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3225661.bpmd",
+    "md5": "03a8148ae8e97496d27f180e747d3ef0",
+    "bytes": 10561280
+   }
+  },
+  {
+   "id": 3765936,
+   "titulo": "CICADA3302",
+   "artista": "Camellia",
+   "mapper": "_Y u r i_",
+   "dificultad": "WILDCARD_CHASE'S QUATTUOR SV",
+   "set_osu": 1579707,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3765936.bpm",
+    "md5": "1e8438eef695d53bf4a90f0f4845d732",
+    "bytes": 717888
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3765936.bpmd",
+    "md5": "8465898760412646b8abcb5aea75106b",
+    "bytes": 10561280
+   }
+  },
+  {
+   "id": 2869743,
+   "titulo": "Kamah (Scythe)",
+   "artista": "Camellia",
+   "mapper": "Ticle",
+   "dificultad": "Bringo's Insane",
+   "set_osu": 1314013,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2869743.bpm",
+    "md5": "3f82658b2a02c3fcc2b5b431e2c44c92",
+    "bytes": 400336
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2869743.bpmd",
+    "md5": "57bd9923ba244600b9747a528318374d",
+    "bytes": 6894448
+   }
+  },
+  {
+   "id": 2723400,
+   "titulo": "Kamah (Scythe)",
+   "artista": "Camellia",
+   "mapper": "Ticle",
+   "dificultad": "Set them free",
+   "set_osu": 1314013,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2723400.bpm",
+    "md5": "e341e8323e8178ab67f64fbfd8a7786a",
+    "bytes": 457776
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2723400.bpmd",
+    "md5": "f9c3fc47a2acbd4a3c2d70560bf76916",
+    "bytes": 6894448
+   }
+  },
+  {
+   "id": 1242696,
+   "titulo": "Backbeat Maniac",
+   "artista": "Camellia",
+   "mapper": "Evening",
+   "dificultad": "Rewind VIP",
+   "set_osu": 586848,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1242696.bpm",
+    "md5": "40c77ba26a5c1bc38955148c020c4e22",
+    "bytes": 367984
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1242696.bpmd",
+    "md5": "898c94627ded8f4dc4702554053f362d",
+    "bytes": 9046736
+   }
+  },
+  {
+   "id": 3648807,
+   "titulo": "Electromagnetic Stealth Girl Born In Philadelphia",
+   "artista": "Camellia",
+   "mapper": "lovely_hyahya",
+   "dificultad": "Disappeared In The Void Of Nihilism. // AlexHya's Insane",
+   "set_osu": 1608630,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3648807.bpm",
+    "md5": "5dfc2298938d131f97cc89f987e9455e",
+    "bytes": 483008
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3648807.bpmd",
+    "md5": "8c367e13bf57a3c22155ada9df168ec1",
+    "bytes": 7093232
+   }
+  },
+  {
+   "id": 3648804,
+   "titulo": "Electromagnetic Stealth Girl Born In Philadelphia",
+   "artista": "Camellia",
+   "mapper": "lovely_hyahya",
+   "dificultad": "Eldridge Philadelphia Experiment. // hyafissh's Expert",
+   "set_osu": 1608630,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3648804.bpm",
+    "md5": "a8be550e3b768a3c46d8f51b1539c08b",
+    "bytes": 604368
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3648804.bpmd",
+    "md5": "45e14a2512c0d0f28ab9840dae5beb3a",
+    "bytes": 7093232
+   }
+  },
+  {
+   "id": 3387717,
+   "titulo": "ZOMBIE CIRCUS",
+   "artista": "Camellia",
+   "mapper": "AlexDunk",
+   "dificultad": "INSANE.",
+   "set_osu": 1518740,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3387717.bpm",
+    "md5": "02e5a873920c9e4abc5c2f9e0348655b",
+    "bytes": 284544
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3387717.bpmd",
+    "md5": "6dfaf0c33618f34daed66a686feedc4b",
+    "bytes": 5856912
+   }
+  },
+  {
+   "id": 3108865,
+   "titulo": "ZOMBIE CIRCUS",
+   "artista": "Camellia",
+   "mapper": "AlexDunk",
+   "dificultad": "BAD ENDDING.",
+   "set_osu": 1518740,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3108865.bpm",
+    "md5": "51890f720460271d0092b23377aa8d4d",
+    "bytes": 356544
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3108865.bpmd",
+    "md5": "8250bf4565a2542ec8a6f77d0673e5ed",
+    "bytes": 5856912
+   }
+  },
+  {
+   "id": 2147852,
+   "titulo": "Artificial Snow",
+   "artista": "Camellia",
+   "mapper": "Dergo",
+   "dificultad": "ash's hard",
+   "set_osu": 1026319,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2147852.bpm",
+    "md5": "e305195a79782e737726a15d1ebbae8a",
+    "bytes": 224576
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2147852.bpmd",
+    "md5": "be59cc20ea3bbf3b0fc650655883a563",
+    "bytes": 6385424
+   }
+  },
+  {
+   "id": 2146334,
+   "titulo": "Artificial Snow",
+   "artista": "Camellia",
+   "mapper": "Dergo",
+   "dificultad": "lucent",
+   "set_osu": 1026319,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2146334.bpm",
+    "md5": "02b8ee1cc04a4be30af8a4183319335d",
+    "bytes": 211200
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2146334.bpmd",
+    "md5": "4c975fdbfb3e9affb2839aa9cf32947c",
+    "bytes": 6385424
+   }
+  },
+  {
+   "id": 1860459,
+   "titulo": "crystallized",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "myself, my voice",
+   "set_osu": 890013,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1860459.bpm",
+    "md5": "c3099d13438859913c1d56b345519967",
+    "bytes": 258480
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1860459.bpmd",
+    "md5": "df2b7613e2af89871539cb6640e5ec36",
+    "bytes": 6649456
+   }
+  },
+  {
+   "id": 1940608,
+   "titulo": "Newspapers for Magicians",
+   "artista": "Camellia",
+   "mapper": "Leniane",
+   "dificultad": "Grimoire for Spells",
+   "set_osu": 929143,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1940608.bpm",
+    "md5": "bd6c56c99d8d5d25136c74943bc04275",
+    "bytes": 369056
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/1940608.bpmd",
+    "md5": "c3e84bace721487420e737b01e0cd011",
+    "bytes": 7036128
+   }
+  },
+  {
+   "id": 2588388,
+   "titulo": "Nacreous Snowmelt",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "Pearlescence",
+   "set_osu": 1089407,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2588388.bpm",
+    "md5": "c7f08d83468e470d59d7ea07f103d1ab",
+    "bytes": 710064
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2588388.bpmd",
+    "md5": "3ac6de093e859abdb136ee7569e285e3",
+    "bytes": 10586048
+   }
+  },
+  {
+   "id": 2477832,
+   "titulo": "Arche",
+   "artista": "Camellia",
+   "mapper": "Dubstek",
+   "dificultad": "Break It Down",
+   "set_osu": 1189075,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2477832.bpm",
+    "md5": "2313165c0e1f988d950cb4b27be70de1",
+    "bytes": 578688
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2477832.bpmd",
+    "md5": "5e715800814a46ff4435aa8b82858815",
+    "bytes": 7717744
+   }
+  },
+  {
+   "id": 3740747,
+   "titulo": "B L A C K - R A Y",
+   "artista": "Camellia",
+   "mapper": "Mipha-",
+   "dificultad": "A N O T H E R",
+   "set_osu": 1656978,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3740747.bpm",
+    "md5": "fef1d0a06072035d7bc390b557045128",
+    "bytes": 259952
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3740747.bpmd",
+    "md5": "fe446529f18f4679e53c776c89aaa0de",
+    "bytes": 6624912
+   }
+  },
+  {
+   "id": 3746231,
+   "titulo": "B L A C K - R A Y",
+   "artista": "Camellia",
+   "mapper": "Mipha-",
+   "dificultad": "B L A C K - A N O T H E R",
+   "set_osu": 1656978,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3746231.bpm",
+    "md5": "132e1f3d19db794e72476939e5e2429b",
+    "bytes": 325024
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3746231.bpmd",
+    "md5": "71ee1b6a233cc454df5c5a001540afe0",
+    "bytes": 6624912
+   }
+  },
+  {
+   "id": 3382064,
+   "titulo": "B L A C K - R A Y",
+   "artista": "Camellia",
+   "mapper": "Mipha-",
+   "dificultad": "D A R K - M A G I C I A N  T O A P H",
+   "set_osu": 1656978,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3382064.bpm",
+    "md5": "d695867d07caf3b8438dd472b5cbfd0c",
+    "bytes": 336592
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3382064.bpmd",
+    "md5": "a6e2344816b30eac88f9f1ca983f96b1",
+    "bytes": 6624912
+   }
+  },
+  {
+   "id": 2990331,
+   "titulo": "NUCLEAR-STAR",
+   "artista": "Camellia",
+   "mapper": "BringoBrango",
+   "dificultad": "SUPER-NOVA",
+   "set_osu": 1454619,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2990331.bpm",
+    "md5": "28a35c128aba9ad7a08db2c04f1febed",
+    "bytes": 436848
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2990331.bpmd",
+    "md5": "a477980c473938dfbe0710710adff967",
+    "bytes": 7058208
+   }
+  },
+  {
+   "id": 4435571,
+   "titulo": "Kisaragi",
+   "artista": "Camellia",
+   "mapper": "-mint-",
+   "dificultad": "Departure",
+   "set_osu": 2112649,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/4435571.bpm",
+    "md5": "57c09284fe670a3dc2bf80a0133c3938",
+    "bytes": 591328
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/4435571.bpmd",
+    "md5": "04fea7601ab8c6641d7d3707ac3e25c3",
+    "bytes": 8522064
+   }
+  },
+  {
+   "id": 5253707,
+   "titulo": "Parallel Universe Shifter",
+   "artista": "Camellia",
+   "mapper": "Linlime",
+   "dificultad": "Homeworld",
+   "set_osu": 2416672,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5253707.bpm",
+    "md5": "492e5cd9ba51ae549a3f17964ab1cd03",
+    "bytes": 641072
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5253707.bpmd",
+    "md5": "f3239b1255518c4d5850520cfbc3080b",
+    "bytes": 10309392
+   }
+  },
+  {
+   "id": 2205280,
+   "titulo": "Embracing intelligences",
+   "artista": "Camellia",
+   "mapper": "Leniane",
+   "dificultad": "Hard",
+   "set_osu": 1055424,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2205280.bpm",
+    "md5": "988251138e65304caa154e90c70fb1dc",
+    "bytes": 153680
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2205280.bpmd",
+    "md5": "0b2288ba3c50e84a791682fa43f08d26",
+    "bytes": 5477056
+   }
+  },
+  {
+   "id": 2205279,
+   "titulo": "Embracing intelligences",
+   "artista": "Camellia",
+   "mapper": "Leniane",
+   "dificultad": "Acceptance",
+   "set_osu": 1055424,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2205279.bpm",
+    "md5": "26ec0f9b53f59e60b7c1211d5f33365e",
+    "bytes": 239056
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2205279.bpmd",
+    "md5": "67d12f6061569dc8116e757c8d71ae46",
+    "bytes": 5477056
+   }
+  },
+  {
+   "id": 2116796,
+   "titulo": "Beyond the Geostationary Orbit Level",
+   "artista": "Camellia",
+   "mapper": "Leniane",
+   "dificultad": "Synergic Ascent",
+   "set_osu": 1011337,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2116796.bpm",
+    "md5": "a95a7fd239cb2036e3eafaa4a290f561",
+    "bytes": 393584
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2116796.bpmd",
+    "md5": "b14373149d133ee84c7c598755f2536f",
+    "bytes": 7166112
+   }
+  },
+  {
+   "id": 2116795,
+   "titulo": "Beyond the Geostationary Orbit Level",
+   "artista": "Camellia",
+   "mapper": "Leniane",
+   "dificultad": "Equatorial",
+   "set_osu": 1011337,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2116795.bpm",
+    "md5": "8ee17bba7aeb7a006d858985941fa4a1",
+    "bytes": 434016
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/2116795.bpmd",
+    "md5": "538028fd28eb2a35cd9c30673512c5dc",
+    "bytes": 7166112
+   }
+  },
+  {
+   "id": 3989134,
+   "titulo": "Zhuzhzhalka76",
+   "artista": "Camellia",
+   "mapper": "Dubstek",
+   "dificultad": "UVB-76",
+   "set_osu": 1931038,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3989134.bpm",
+    "md5": "f18a97306195de0195f9a7e6f736aa67",
+    "bytes": 501168
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/3989134.bpmd",
+    "md5": "6b69307881580e0148d658e4f61eb399",
+    "bytes": 6594816
+   }
+  },
+  {
+   "id": 5202892,
+   "titulo": "POLYBIUS GB SPEEDRUN (Glitchless 100% WR in 0:03:57)",
+   "artista": "Camellia",
+   "mapper": "Ryax",
+   "dificultad": "VIRTUAL REALITIZATION",
+   "set_osu": 2400066,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5202892.bpm",
+    "md5": "7d4f44fe036b4ecf135da785288ef3f2",
+    "bytes": 382736
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5202892.bpmd",
+    "md5": "1766f43cc2d8d62333fb7f1d87b75241",
+    "bytes": 5880736
+   }
+  },
+  {
+   "id": 5356581,
+   "titulo": "Kikai No Tsubasa (feat. Kasane Teto)",
+   "artista": "Camellia",
+   "mapper": "phuongkhoa102",
+   "dificultad": "The Wings That Never Rust",
+   "set_osu": 2451984,
+   "licencia": "Permiso 3a de cametek.jp (charts gratis)",
+   "licencia_url": "https://cametek.jp/songuse_en.html",
+   "fuente": "cametek.jp",
+   "isrc": "",
+   "bpm": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5356581.bpm",
+    "md5": "13ef530bebdaadf892fe1029e0187b2d",
+    "bytes": 757456
+   },
+   "bpmd": {
+    "url": "https://github.com/RyoPenguin/bb606-canciones/releases/download/osu-camellia-1/5356581.bpmd",
+    "md5": "ac99a28c13b141f386e87ee457ad9a0d",
+    "bytes": 12096464
+   }
+  }
+ ]
+}
