@@ -1,0 +1,50 @@
+"Alone intelligence" - Camellia (cametek.jp) [album CTCD-018]
+"Arche" - Camellia (cametek.jp) [album CTCD-019]
+"Arcology On Permafrost" - Camellia (cametek.jp) [album CTCD-018]
+"Artificial Snow" - Camellia (cametek.jp) [album CTCD-012]
+"B L A C K - R A Y" - Camellia (cametek.jp) [album CTCD-019]
+"Backbeat Maniac" - Camellia (cametek.jp) [playlist oficial permitida]
+"Beyond the Geostationary Orbit Level" - Camellia (cametek.jp) [album CTCD-018]
+"Blackmagik Blazing" - Camellia (cametek.jp) [album CTCD-019]
+"CICADA3302" - Camellia (cametek.jp) [playlist oficial permitida]
+"Clouds in the Blue" - Camellia (cametek.jp) [playlist oficial permitida]
+"Embracing intelligences" - Camellia (cametek.jp) [album CTCD-018]
+"Exit This Earth's Atomosphere" - Camellia (cametek.jp) [album CTCD-011]
+"Fastest Crash" - Camellia (cametek.jp) [album CTCD-007]
+"GHOST" - Camellia (cametek.jp) [playlist oficial permitida]
+"GHOUL" - Camellia (cametek.jp) [playlist oficial permitida]
+"Kamah (Scythe)" - Camellia (cametek.jp) [playlist oficial permitida]
+"Kikai No Tsubasa (feat. Kasane Teto)" - Camellia (cametek.jp) [playlist oficial permitida]
+"KillerBeast" - Camellia (cametek.jp) [album CTCD-019]
+"Kisaragi" - Camellia (cametek.jp) [playlist oficial permitida]
+"Light It Up" - Camellia (cametek.jp) [album CTCD-012]
+"NUCLEAR-STAR" - Camellia (cametek.jp) [album CTCD-012]
+"Nacreous Snowmelt" - Camellia (cametek.jp) [playlist oficial permitida]
+"Newspapers for Magicians" - Camellia (cametek.jp) [playlist oficial permitida]
+"OOPARTS" - Camellia (cametek.jp) [playlist oficial permitida]
+"PLANET//SHAPER" - Camellia (cametek.jp) [album CTCD-011]
+"POLYBIUS GB SPEEDRUN (Glitchless 100% WR in 0:03:57)" - Camellia (cametek.jp) [playlist oficial permitida]
+"Parallel Universe Shifter" - Camellia (cametek.jp) [playlist oficial permitida]
+"Quaoar" - Camellia (cametek.jp) [album CTCD-018]
+"WHAT THE CAT!?" - Camellia (cametek.jp) [playlist oficial permitida]
+"We Could Get More Machinegun Psystyle! (And More Genre Switches)" - Camellia (cametek.jp) [album CTCD-019]
+"ZOMBIE CIRCUS" - Camellia (cametek.jp) [playlist oficial permitida]
+"Zhuzhzhalka76" - Camellia (cametek.jp) [playlist oficial permitida]
+"crystallized" - Camellia (cametek.jp) [album CTCD-012]
+"t/a/n/a/s/i/n/n" - Camellia (cametek.jp) [playlist oficial permitida]
+
+(c) Camellia, todos los derechos reservados. Uso bajo su guia, seccion 3a (charts no oficiales, distribucion gratis): https://cametek.jp/songuse_en.html
+PROHIBIDO vender estos charts o archivos. Camellia no participa ni avala este proyecto.
+Los charts y SV son de cada mapper de osu! (ver MAPA.md); si alguno pide quitar el suyo, se quita.
+
+STORYBOARDS (pasados a video; ilustraciones y logos quitados, sin dibujos nuevos salvo un fondo liso):
+- Parallel Universe Shifter: storyboard de Noffy, set de -mint- https://osu.ppy.sh/beatmapsets/2062263
+- Newspapers for Magicians: storyboard de Affirmation (con cambios de Leniane) https://osu.ppy.sh/beatmapsets/929143
+- Arcology On Permafrost: storyboard de Affirmation, set de Dubstek https://osu.ppy.sh/beatmapsets/1114561
+
+FONDOS ORIGINALES
+- Clouds in the Blue: foto de Pixabay (licencia de contenido de Pixabay) https://pixabay.com/photos/mountains-sunrise-dawn-beautiful-1985027/
+- Embracing intelligences: foto de Andrew Coelho, licencia Unsplash https://unsplash.com/photos/m6tAqZvy4RM
+- Fastest Crash: arte de Yuumei https://www.yuumeiart.com
+- Backbeat Maniac: arte de Ghostar https://www.pixiv.net/artworks/46720420 (sin modificar)
+Si eres autor de algo de aqui y quieres que se quite, se quita. Detalle en INVENTARIO_FONDOS.md.
